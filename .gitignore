@@ -1,0 +1,62 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Build artifacts
+/dist/
+/build/
+/out/
+/coverage/
+.nyc_output/
+
+# Test reports
+reports/
+test-results/
+junit/
+allure-results/
+allure-report/
+mochawesome-report/
+playwright-report/
+
+# Screenshots / videos
+screenshots/
+videos/
+*.png
+*.mp4
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# IDE / Editor
+.vscode/
+.idea/
+*.iml
+*.code-workspace
+
+# Caches
+.eslintcache
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Selenium / drivers / temp
+drivers/
+.selenium/
+logs/
+tmp/
+temp/
+
+# Generated artifacts in subfolders (for monorepos)
+**/dist/
+**/build/
+**/coverage/
