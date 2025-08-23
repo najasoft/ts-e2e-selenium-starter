@@ -1,9 +1,15 @@
 # TC_010: Verify Subscription in home page
+
 ## Objective
-Automate the scenario: **Verify Subscription in home page**.
+
+Verify that newsletter subscription works from the home page footer.
 
 ## Steps
-_Steps will be filled from detailed test case source._
 
-## Expected Result
-- The expected outcome for this test case should match the functional spec.
+1. Launch browser
+2. Navigate to url `http://automationexercise.com`
+3. Verify that home page is visible successfully
+4. Scroll down to footer
+5. Verify text **'SUBSCRIPTION'**
+6. Enter email address in input and click arrow button
+7. Verify success message **'You have been successfully subscribed!'** is visible

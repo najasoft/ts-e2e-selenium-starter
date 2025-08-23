@@ -3,10 +3,11 @@ import { Browser, Builder, By, ThenableWebDriver, until, WebElement } from "sele
 export class BrowserWrapper {
     private driver: ThenableWebDriver;
     constructor() {
-        this.driver = new Builder().forBrowser(Browser.CHROME).build();
+        const builder = new Builder().forBrowser(Browser.CHROME);
+        this.driver = builder.build();
     }
     async goto(url: string): Promise<void> { await this.driver.get(url); }
-    async find(css: string): Promise<WebElement> { return await this.driver.findElement(By.css(css)) }
+    async find(selector: string, selectorType: string = 'css'): Promise<WebElement> { return await this.driver.findElement(By.css(selector)) }
     async waitVisible(css: string, timeout: number = 5000): Promise<WebElement> {
         const elt = await this.driver.wait(until.elementLocated(By.css(css)), timeout);
         await this.driver.wait(until.elementIsVisible(elt), timeout);

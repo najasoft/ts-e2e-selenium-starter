@@ -14,7 +14,7 @@ export class HomePage extends BasePage {
         return await this.waitVisible(this.sliderLocator);
     }
     async signUpLoginClick(): Promise<void> {
-        this.click(this.signUpLoginLocator);
+        await this.click(this.signUpLoginLocator);
     }
 
 

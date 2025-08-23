@@ -1,9 +1,17 @@
 # TC_008: Verify All Products and product detail page
+
 ## Objective
-Automate the scenario: **Verify All Products and product detail page**.
+
+Verify that the All Products page lists products and that product details are visible on the product detail page.
 
 ## Steps
-_Steps will be filled from detailed test case source._
 
-## Expected Result
-- The expected outcome for this test case should match the functional spec.
+1. Launch browser
+2. Navigate to url `http://automationexercise.com`
+3. Verify that home page is visible successfully
+4. Click on **'Products'** button
+5. Verify user is navigated to **ALL PRODUCTS** page successfully
+6. The products list is visible
+7. Click on **'View Product'** of first product
+8. User is landed to product detail page
+9. Verify that detail is visible: product name, category, price, availability, condition, brand

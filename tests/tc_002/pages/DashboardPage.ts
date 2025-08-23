@@ -13,6 +13,8 @@ export class DashboardPage extends HomePage {
 
     //delete button
     private deleteBtnLocator = "a[href='/delete_account']"
+    // logout button
+    private logoutButtonLocator = "a[href='/logout']";
 
 
     public async getLoggedInMessage(): Promise<string> {
@@ -24,6 +26,10 @@ export class DashboardPage extends HomePage {
     public async deleteAccount(): Promise<DeleteAccountPage> {
         await this.click(this.deleteBtnLocator);
         return new DeleteAccountPage(this.browser);
+    }
+
+    public async logout(): Promise<void> {
+        await this.click(this.logoutButtonLocator);
     }
 
 

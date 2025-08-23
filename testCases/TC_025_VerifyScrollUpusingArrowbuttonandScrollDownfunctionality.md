@@ -1,9 +1,15 @@
 # TC_025: Verify Scroll Up using 'Arrow' button and Scroll Down functionality
+
 ## Objective
-Automate the scenario: **Verify Scroll Up using 'Arrow' button and Scroll Down functionality**.
+
+Verify scrolling down and then scrolling up to the top using the arrow button.
 
 ## Steps
-_Steps will be filled from detailed test case source._
 
-## Expected Result
-- The expected outcome for this test case should match the functional spec.
+1. Launch browser
+2. Navigate to url `http://automationexercise.com`
+3. Verify that home page is visible successfully
+4. Scroll down page to bottom
+5. Verify **'SUBSCRIPTION'** is visible
+6. Click on arrow at bottom right side to move upward
+7. Verify that page is scrolled up and **'Full-Fledged practice website for Automation Engineers'** text is visible on screen

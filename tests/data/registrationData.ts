@@ -37,7 +37,7 @@ export class RegistrationDataFactory {
             name: `${firstName} ${lastName}`,
             email,
             basic: {
-                password: 'Test@123',
+                password: faker.internet.password(),//'Test@123',
                 day: '10',
                 month: 'May',
                 year: '1990',
@@ -48,11 +48,11 @@ export class RegistrationDataFactory {
                 lastName,
                 company: faker.company.name(),
                 address1: faker.location.streetAddress(),
-                address2: 'Suite 100',
-                country: 'Canada',
-                state: 'Quebec',
-                city: 'Montreal',
-                zipcode: 'H1A1A1',
+                address2: faker.location.secondaryAddress(),//'Suite 100',
+                country: faker.location.country(),//'Canada',
+                state: faker.location.state(), //'Quebec',
+                city: faker.location.city(), //'Montreal',
+                zipcode: faker.location.zipCode(),//'H1A1A1',
                 mobile: faker.string.numeric(10)
             }
         };

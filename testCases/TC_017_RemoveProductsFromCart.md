@@ -1,9 +1,15 @@
 # TC_017: Remove Products From Cart
+
 ## Objective
-Automate the scenario: **Remove Products From Cart**.
+
+Verify that a product can be removed from the cart.
 
 ## Steps
-_Steps will be filled from detailed test case source._
 
-## Expected Result
-- The expected outcome for this test case should match the functional spec.
+1. Launch browser
+2. Navigate to url `http://automationexercise.com`
+3. Add products to cart
+4. Click **'Cart'** button
+5. Verify that cart page is displayed
+6. Click **'X'** button corresponding to particular product
+7. Verify that product is removed from the cart

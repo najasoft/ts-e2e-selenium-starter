@@ -1,9 +1,15 @@
 # TC_022: Add to cart from Recommended items
+
 ## Objective
-Automate the scenario: **Add to cart from Recommended items**.
+
+Verify that a product can be added to cart from the Recommended Items section.
 
 ## Steps
-_Steps will be filled from detailed test case source._
 
-## Expected Result
-- The expected outcome for this test case should match the functional spec.
+1. Launch browser
+2. Navigate to url `http://automationexercise.com`
+3. Scroll to bottom of page
+4. Verify **'RECOMMENDED ITEMS'** are visible
+5. Click on **'Add To Cart'** on a Recommended product
+6. Click on **'View Cart'** button
+7. Verify that product is displayed in cart page

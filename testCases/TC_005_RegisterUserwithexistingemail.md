@@ -1,9 +1,14 @@
 # TC_005: Register User with existing email
+
 ## Objective
-Automate the scenario: **Register User with existing email**.
+
+Verify that a user cannot register using an email address that is already registered.
 
 ## Steps
-_Steps will be filled from detailed test case source._
 
-## Expected Result
-- The expected outcome for this test case should match the functional spec.
+1. Launch browser
+2. Navigate to url `http://automationexercise.com`
+3. Click on **'Signup / Login'** button
+4. Enter name and already registered email address
+5. Click **'Signup'** button
+6. Verify error **'Email Address already exist!'** is visible

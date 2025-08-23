@@ -1,6 +1,7 @@
 import { Browser, Builder, By, until, WebDriver, WebElement } from "selenium-webdriver";
 import { config } from "../config";
 import { RegistrationDataFactory } from "./data/registrationData";
+import { exit } from "node:process";
 async function waitForVisibility(locator: By, driver: WebDriver): Promise<WebElement | undefined> {
     try {
         const elt: WebElement = await driver.wait(until.elementLocated(locator), 5000);
