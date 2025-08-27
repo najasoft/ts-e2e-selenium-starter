@@ -1,0 +1,3 @@
+Sample attachment for TC_006 - Contact Us form.
+This is a tiny text payload to exercise file upload in Selenium.
+Generated: 2025-08-23

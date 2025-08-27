@@ -1,5 +1,5 @@
 import { BrowserWrapper } from "../lib/browser";
-import { BasePage } from "./BasePage";
+import { BasePage } from "./common/BasePage";
 import { DashboardPage } from "./DashboardPage";
 import { SignupPage } from "./SignupPage";
 

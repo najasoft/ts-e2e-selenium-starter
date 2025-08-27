@@ -1,4 +1,4 @@
-# TC_012: Add Products in Cart
+# TC_012: Add Products to Cart
 
 ## Objective
 
